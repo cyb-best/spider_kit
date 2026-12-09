@@ -1,0 +1,6 @@
+# pip freeze > requirements.txt
+requests
+curl_cffi
+lxml
+beautifulsoup4
+python-dotenv
